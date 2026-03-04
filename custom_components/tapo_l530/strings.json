@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Tapo L530",
+        "description": "Enter your TP-Link Tapo account credentials and the bulb's IP address.",
+        "data": {
+          "username": "Tapo Username (email)",
+          "password": "Tapo Password",
+          "ip_address": "Bulb IP Address",
+          "scan_interval": "Poll Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the device. Check IP address and credentials."
+    },
+    "abort": {
+      "already_configured": "This device is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tapo L530 Options",
+        "description": "Adjust polling interval and auto on/off schedule.",
+        "data": {
+          "scan_interval": "Poll Interval (seconds)",
+          "schedule_enabled": "Enable schedule",
+          "schedule_on_time": "Turn ON time (HH:MM, 24h)",
+          "schedule_off_time": "Turn OFF time (HH:MM, 24h)"
+        }
+      }
+    },
+    "error": {
+      "invalid_time_format": "Time must be in HH:MM 24-hour format (e.g. 07:30)."
+    }
+  },
+  "services": {
+    "set_schedule": {
+      "name": "Set Schedule",
+      "description": "Configure an automatic on/off schedule for the bulb.",
+      "fields": {
+        "enabled": {
+          "name": "Enabled",
+          "description": "Whether to enable the schedule."
+        },
+        "on_time": {
+          "name": "Turn ON time",
+          "description": "Time to turn the bulb on (HH:MM, 24h). Leave empty to keep unchanged."
+        },
+        "off_time": {
+          "name": "Turn OFF time",
+          "description": "Time to turn the bulb off (HH:MM, 24h). Leave empty to keep unchanged."
+        }
+      }
+    }
+  }
+}

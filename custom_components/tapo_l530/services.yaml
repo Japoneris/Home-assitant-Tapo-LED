@@ -1,0 +1,25 @@
+set_schedule:
+  name: Set Schedule
+  description: Configure an automatic on/off schedule for the Tapo L530 bulb.
+  fields:
+    enabled:
+      name: Enabled
+      description: Enable or disable the schedule.
+      required: true
+      example: true
+      selector:
+        boolean:
+    on_time:
+      name: Turn ON time
+      description: "Time to turn the bulb on, in HH:MM 24-hour format. Example: 07:30"
+      required: false
+      example: "07:30"
+      selector:
+        text:
+    off_time:
+      name: Turn OFF time
+      description: "Time to turn the bulb off, in HH:MM 24-hour format. Example: 23:00"
+      required: false
+      example: "23:00"
+      selector:
+        text:

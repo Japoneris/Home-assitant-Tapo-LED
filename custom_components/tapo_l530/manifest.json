@@ -1,0 +1,10 @@
+{
+  "domain": "tapo_l530",
+  "name": "Tapo L530 Color Bulb",
+  "version": "1.0.0",
+  "config_flow": true,
+  "documentation": "https://github.com/mihai-dinculescu/tapo/tree/main/tapo-py",
+  "requirements": ["tapo>=0.4"],
+  "iot_class": "local_polling",
+  "codeowners": ["@japoneris"]
+}
